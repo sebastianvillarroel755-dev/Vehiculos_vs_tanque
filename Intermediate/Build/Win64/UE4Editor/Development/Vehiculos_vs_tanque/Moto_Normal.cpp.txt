@@ -1,0 +1,5 @@
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Definitions.Vehiculos_vs_tanque.h
+D:\labcurso\Vehiculos_vs_tanque\Source\Vehiculos_vs_tanque\Public\Moto_Normal.h
+D:\labcurso\Vehiculos_vs_tanque\Source\Vehiculos_vs_tanque\Public\Motos_Padre.h
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Inc\Vehiculos_vs_tanque\Motos_Padre.generated.h
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Inc\Vehiculos_vs_tanque\Moto_Normal.generated.h

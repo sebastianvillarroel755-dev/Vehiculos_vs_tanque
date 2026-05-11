@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <None Include="..\..\Vehiculos_vs_tanque.uproject" />
+    <Filter Include="Source">
+      <UniqueIdentifier>{6CB18171-026F-448A-A5FC-2BCC8AE04893}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Vehiculos_vs_tanque.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <None Include="..\..\Source\Vehiculos_vs_tanqueEditor.Target.cs">
+      <Filter>Source</Filter>
+    </None>
+    <Filter Include="Config">
+      <UniqueIdentifier>{8B23807D-5479-4949-B614-6EC65ECF3D65}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Config\DefaultEditor.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEditorPerProjectUserSettings.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultEngine.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultGame.ini">
+      <Filter>Config</Filter>
+    </None>
+    <None Include="..\..\Config\DefaultInput.ini">
+      <Filter>Config</Filter>
+    </None>
+    <Filter Include="Source\Vehiculos_vs_tanque">
+      <UniqueIdentifier>{E14E4D94-B1BD-4950-8216-DBBA65C70EC7}</UniqueIdentifier>
+    </Filter>
+    <None Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanque.Build.cs">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </None>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanque.cpp">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanque.h">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanqueGameMode.cpp">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanqueGameMode.h">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanqueHud.cpp">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanqueHud.h">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanquePawn.cpp">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanquePawn.h">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanqueWheelFront.cpp">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanqueWheelFront.h">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanqueWheelRear.cpp">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanqueWheelRear.h">
+      <Filter>Source\Vehiculos_vs_tanque</Filter>
+    </ClInclude>
+    <Filter Include="Source\Vehiculos_vs_tanque\Private">
+      <UniqueIdentifier>{9D753994-A3E2-4D73-9638-F256AC4C164F}</UniqueIdentifier>
+    </Filter>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Private\Autos_Padre.cpp">
+      <Filter>Source\Vehiculos_vs_tanque\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Private\Auto_Liviano_H.cpp">
+      <Filter>Source\Vehiculos_vs_tanque\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Private\Auto_normal_H.cpp">
+      <Filter>Source\Vehiculos_vs_tanque\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Private\Auto_Pesado_H.cpp">
+      <Filter>Source\Vehiculos_vs_tanque\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Private\Motos_Padre.cpp">
+      <Filter>Source\Vehiculos_vs_tanque\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Private\Moto_Liviana_H.cpp">
+      <Filter>Source\Vehiculos_vs_tanque\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Private\Moto_Normal.cpp">
+      <Filter>Source\Vehiculos_vs_tanque\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\Vehiculos_vs_tanque\Private\Moto_Pesada_H.cpp">
+      <Filter>Source\Vehiculos_vs_tanque\Private</Filter>
+    </ClCompile>
+    <Filter Include="Source\Vehiculos_vs_tanque\Public">
+      <UniqueIdentifier>{7CA6F1E2-D65F-4B0D-8A97-9010D6C71F79}</UniqueIdentifier>
+    </Filter>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Public\Autos_Padre.h">
+      <Filter>Source\Vehiculos_vs_tanque\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Public\Auto_Liviano_H.h">
+      <Filter>Source\Vehiculos_vs_tanque\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Public\Auto_normal_H.h">
+      <Filter>Source\Vehiculos_vs_tanque\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Public\Auto_Pesado_H.h">
+      <Filter>Source\Vehiculos_vs_tanque\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Public\Motos_Padre.h">
+      <Filter>Source\Vehiculos_vs_tanque\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Public\Moto_Liviana_H.h">
+      <Filter>Source\Vehiculos_vs_tanque\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Public\Moto_Normal.h">
+      <Filter>Source\Vehiculos_vs_tanque\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Source\Vehiculos_vs_tanque\Public\Moto_Pesada_H.h">
+      <Filter>Source\Vehiculos_vs_tanque\Public</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

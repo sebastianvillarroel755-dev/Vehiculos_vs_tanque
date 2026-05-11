@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "Vehiculos_vs_tanque",
+			"Path": "D:\\labcurso\\Vehiculos_vs_tanque\\Source\\Vehiculos_vs_tanque.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "Vehiculos_vs_tanqueEditor",
+			"Path": "D:\\labcurso\\Vehiculos_vs_tanque\\Source\\Vehiculos_vs_tanqueEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

@@ -1,0 +1,35 @@
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Definitions.Vehiculos_vs_tanque.h
+D:\labcurso\Vehiculos_vs_tanque\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanqueGameMode.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/GameModeBase.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Engine/ServerStatReplicator.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\ServerStatReplicator.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameModeBase.generated.h
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Inc\Vehiculos_vs_tanque\Vehiculos_vs_tanqueGameMode.generated.h
+D:\labcurso\Vehiculos_vs_tanque\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanquePawn.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Runtime\PhysXVehicles\Source\PhysXVehicles\Public\WheeledVehicle.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Runtime\PhysXVehicles\Intermediate\Build\Win64\UE4Editor\Inc\PhysXVehicles\WheeledVehicle.generated.h
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Inc\Vehiculos_vs_tanque\Vehiculos_vs_tanquePawn.generated.h
+D:\labcurso\Vehiculos_vs_tanque\Source\Vehiculos_vs_tanque\Vehiculos_vs_tanqueHud.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/HUD.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/HUDHitBox.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/DebugTextInfo.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\DebugTextInfo.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\HUD.generated.h
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Inc\Vehiculos_vs_tanque\Vehiculos_vs_tanqueHud.generated.h
+D:\labcurso\Vehiculos_vs_tanque\Source\Vehiculos_vs_tanque\Public\Auto_Liviano_H.h
+D:\labcurso\Vehiculos_vs_tanque\Source\Vehiculos_vs_tanque\Public\Autos_Padre.h
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Inc\Vehiculos_vs_tanque\Autos_Padre.generated.h
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Inc\Vehiculos_vs_tanque\Auto_Liviano_H.generated.h
+D:\labcurso\Vehiculos_vs_tanque\Source\Vehiculos_vs_tanque\Public\Auto_normal_H.h
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Inc\Vehiculos_vs_tanque\Auto_normal_H.generated.h
+D:\labcurso\Vehiculos_vs_tanque\Source\Vehiculos_vs_tanque\Public\Auto_Pesado_H.h
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Inc\Vehiculos_vs_tanque\Auto_Pesado_H.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/GameplayStatics.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet/KismetSystemLibrary.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/PropertyAccessUtil.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\KismetSystemLibrary.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Sound/DialogueTypes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\DialogueTypes.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Kismet\GameplayStaticsTypes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStaticsTypes.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Inc\Engine\GameplayStatics.generated.h

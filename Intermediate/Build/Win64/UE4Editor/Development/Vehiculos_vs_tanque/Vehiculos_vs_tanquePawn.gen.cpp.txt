@@ -1,0 +1,7 @@
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Definitions.Vehiculos_vs_tanque.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
+D:\labcurso\Vehiculos_vs_tanque\Source\Vehiculos_vs_tanque/Vehiculos_vs_tanquePawn.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Runtime\PhysXVehicles\Source\PhysXVehicles\Public\WheeledVehicle.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Runtime\PhysXVehicles\Intermediate\Build\Win64\UE4Editor\Inc\PhysXVehicles\WheeledVehicle.generated.h
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Inc\Vehiculos_vs_tanque\Vehiculos_vs_tanquePawn.generated.h

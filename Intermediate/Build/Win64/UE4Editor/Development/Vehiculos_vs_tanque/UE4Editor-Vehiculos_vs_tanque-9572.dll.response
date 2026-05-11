@@ -1,0 +1,99 @@
+/MANIFEST:EMBED
+/MANIFESTINPUT:"C:\Program Files\Epic Games\UE_4.27\Engine\Build\Windows\Resources\Default-Win64.manifest"
+/NOLOGO
+/DEBUG
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/FIXED:No
+/NXCOMPAT
+/STACK:12000000
+/DELAY:UNLOAD
+/DLL
+/PDBALTPATH:%_PDB%
+/OPT:NOREF
+/OPT:NOICF
+/INCREMENTAL:NO
+/ignore:4199
+/ignore:4099
+/DELAYLOAD:"d3d12.dll"
+/DELAYLOAD:"DBGHELP.DLL"
+/LIBPATH:"C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\VC\Tools\MSVC\14.29.30133\lib\x64"
+/LIBPATH:"C:\Program Files (x86)\Windows Kits\NETFXSDK\4.8\lib\um\x64"
+/LIBPATH:"C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64"
+/LIBPATH:"C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\um\x64"
+/NODEFAULTLIB:"LIBCMT"
+/NODEFAULTLIB:"LIBCPMT"
+/NODEFAULTLIB:"LIBCMTD"
+/NODEFAULTLIB:"LIBCPMTD"
+/NODEFAULTLIB:"MSVCRTD"
+/NODEFAULTLIB:"MSVCPRTD"
+/NODEFAULTLIB:"LIBC"
+/NODEFAULTLIB:"LIBCP"
+/NODEFAULTLIB:"LIBCD"
+/NODEFAULTLIB:"LIBCPD"
+/FUNCTIONPADMIN
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\Vehiculos_vs_tanqueEditor\Development\Engine\SharedPCH.Engine.ShadowErrors.h.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Autos_Padre.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Auto_Liviano_H.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Auto_normal_H.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Auto_Pesado_H.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Motos_Padre.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Moto_Liviana_H.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Moto_Normal.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Moto_Pesada_H.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanque.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanqueGameMode.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanqueHud.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanquePawn.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanqueWheelFront.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanqueWheelRear.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Autos_Padre.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Auto_Liviano_H.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Auto_normal_H.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Auto_Pesado_H.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Motos_Padre.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Moto_Liviana_H.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Moto_Normal.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Moto_Pesada_H.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanque.init.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanqueGameMode.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanqueHud.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanquePawn.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanqueWheelFront.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Vehiculos_vs_tanqueWheelRear.gen.cpp.obj"
+"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Default.rc2.res"
+"C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Development\Engine\UE4Editor-Engine.lib"
+"C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Development\Core\UE4Editor-Core.lib"
+"C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Development\CoreUObject\UE4Editor-CoreUObject.lib"
+"C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Development\InputCore\UE4Editor-InputCore.lib"
+"C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Runtime\PhysXVehicles\Intermediate\Build\Win64\UE4Editor\Development\PhysXVehicles\UE4Editor-PhysXVehicles.lib"
+"C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4Editor\Development\HeadMountedDisplay\UE4Editor-HeadMountedDisplay.lib"
+"delayimp.lib"
+"wininet.lib"
+"rpcrt4.lib"
+"ws2_32.lib"
+"dbghelp.lib"
+"comctl32.lib"
+"Winmm.lib"
+"kernel32.lib"
+"user32.lib"
+"gdi32.lib"
+"winspool.lib"
+"comdlg32.lib"
+"advapi32.lib"
+"shell32.lib"
+"ole32.lib"
+"oleaut32.lib"
+"uuid.lib"
+"odbc32.lib"
+"odbccp32.lib"
+"netapi32.lib"
+"iphlpapi.lib"
+"setupapi.lib"
+"dwmapi.lib"
+"imm32.lib"
+/OUT:"D:\labcurso\Vehiculos_vs_tanque\Binaries\Win64\UE4Editor-Vehiculos_vs_tanque-9572.dll"
+/IMPLIB:"D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\UE4Editor-Vehiculos_vs_tanque-9572.suppressed.lib"
+/PDB:"D:\labcurso\Vehiculos_vs_tanque\Binaries\Win64\UE4Editor-Vehiculos_vs_tanque-9572.pdb"
+/ignore:4078

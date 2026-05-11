@@ -1,0 +1,3 @@
+D:\labcurso\Vehiculos_vs_tanque\Intermediate\Build\Win64\UE4Editor\Development\Vehiculos_vs_tanque\Definitions.Vehiculos_vs_tanque.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/GeneratedCppIncludes.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\CoreUObject\Public\UObject/MetaData.h
